@@ -1,0 +1,21 @@
+header {
+  background:#f2eadf; 
+  padding: 1rem 2rem;
+  text-align: center;
+}
+
+header h1 {
+  font-size: 1.8rem;
+  color: #0077cc; 
+  margin-bottom: 0.3rem;
+}
+
+header nav a {
+  margin: 0 0.8rem;
+  text-decoration: none;
+  color: #0077cc;
+}
+
+header nav a:hover {
+  text-decoration: underline;
+}

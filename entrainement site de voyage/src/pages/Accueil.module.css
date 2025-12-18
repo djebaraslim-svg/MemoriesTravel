@@ -1,0 +1,24 @@
+.main {
+  min-height: calc(100vh - 70px); /* prend toute la hauteur visible moins le header (ajuste si besoin) */
+  background-image: url('../assets/images/téléchargement.jpg');
+  background-size: cover;       /* l'image prend tout le main */
+  background-position: center;  /* centrée */
+  background-repeat: no-repeat;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  text-align: center;
+  padding: 2rem;
+  color: #0077cc;               /* texte bleu comme le header */
+  background-blend-mode: lighten; /* mélange l'image avec le beige */
+}
+
+h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+p {
+  font-size: 1.2rem;
+}
